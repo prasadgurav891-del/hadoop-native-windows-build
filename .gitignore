@@ -1,0 +1,10 @@
+/out/
+/work/
+__pycache__/
+*.zip
+*.dll
+*.exe
+*.log
+*.jar
+*.gz
+.env*
